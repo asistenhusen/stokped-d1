@@ -1,0 +1,27 @@
+/**
+ * For more details on how to configure Wrangler, refer to:
+ * https://developers.cloudflare.com/workers/wrangler/configuration/
+ */
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "stokped-d1",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-03-03",
+    "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "db_stokped",
+          "database_id": "238a9fbd-fd40-4654-be91-da5f903f4326"
+        }
+    ],
+    "secrets_store_secrets": [
+        {
+            "store_id": "cbde36aa29c34ccaa25651c6bcd1d056",
+            "binding": "SECRET",
+            "secret_name": "SCREET"
+        }
+    ],
+	"observability": {
+		"enabled": true
+	}
+}
